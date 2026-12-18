@@ -1,0 +1,11 @@
+{
+  "total_sales": 2297200.86,
+  "total_profit": 286397.02,
+  "profit_margin": 0.12467217240315605,
+  "total_orders": 5009,
+  "total_customers": 793,
+  "avg_order_value": 458.61,
+  "avg_discount": 0.1562027216329798,
+  "avg_shipping_days": 3.9584750850510306,
+  "yoy_sales_growth": 0.20355961535337053
+}
